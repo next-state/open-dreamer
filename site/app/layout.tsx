@@ -5,9 +5,17 @@ import { asset } from "@/lib/site-config";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "How to train a frontier-level world model",
+  title: "Open Dreamer: How to train a frontier-level world model",
   description:
     "How we trained and open-sourced a frontier-level world model — the lessons, failures, and fixes — with a live, playable demo running on Reactor.",
+  other: {
+    citation_title: "Open Dreamer: How to Train a Frontier-level World Model",
+    citation_author: ["Marti Monso, Diego", "Sacco, Francesco", "Hu, Edward"],
+    citation_publication_date: "2026/07/21",
+    citation_doi: "10.5281/zenodo.21475232",
+    citation_fulltext_html_url: "https://next-state.github.io/open-dreamer/",
+    citation_language: "en",
+  },
 };
 
 export default function RootLayout({

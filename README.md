@@ -260,7 +260,7 @@ If you use Open Dreamer in your research, please cite:
 
 ```bibtex
 @misc{marti2026opendreamer,
-    title={How to Train a Frontier-level World Model},
+    title={{Open Dreamer}: How to Train a Frontier-level World Model},
     author={Marti Monso, Diego and Sacco, Francesco and Hu, Edward},
     month={jul},
     year={2026},
